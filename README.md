@@ -181,5 +181,5 @@ This project is licensed under the **MIT License**.
 ## 👤 Author
 
 **Jasphin Vijay J**  
-📧 **jasphinvijay@gmail.com**
+📧 **jasphinvijayj@gmail.com**
 
