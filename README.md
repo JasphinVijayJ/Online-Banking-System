@@ -172,12 +172,6 @@ Centralized in: **GlobalExceptionHandler**
 
 ---
 
-## 📝 License
-
-This project is licensed under the **MIT License**.
-
----
-
 ## 👤 Author
 
 **Jasphin Vijay J**  
